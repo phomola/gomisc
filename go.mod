@@ -3,7 +3,7 @@ module github.com/phomola/gomisc
 go 1.27
 
 require (
-	github.com/fealsamh/go-utils v0.2.5
+	github.com/fealsamh/go-utils v0.2.6
 	github.com/quagmt/udecimal v1.13.0
 	github.com/sony/gobreaker/v2 v2.4.0
 	github.com/stretchr/testify v1.12.1

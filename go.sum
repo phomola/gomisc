@@ -1,5 +1,5 @@
-github.com/fealsamh/go-utils v0.2.5 h1:DA/pZUKoCTvef4I97ZXuXPzfIqHsDFFSpZe5gbXov7Y=
-github.com/fealsamh/go-utils v0.2.5/go.mod h1:3GSTNVWkoV30ERv61cQjf0Cb80tbaj8Vg8uY2ah1PsQ=
+github.com/fealsamh/go-utils v0.2.6 h1:mRUq7Aty0GPXjUsQRJXuuW1fh80dnXYDpa4fYSlWWOk=
+github.com/fealsamh/go-utils v0.2.6/go.mod h1:p3C056QEgg38YMPJxzuETloZ8q9Cg6FpRvbr0Rq4G+4=
 github.com/golang/protobuf v1.5.4 h1:i7eJL8qZTpSEXOPTxNKhASYpMn+8e5Q6AdndVa1dWek=
 github.com/golang/protobuf v1.5.4/go.mod h1:lnTiLA8Wa4RWRcIUkrtSVa5nRhsEGBg48fD6rSs7xps=
 github.com/google/go-cmp v0.7.0 h1:wk8382ETsv4JYUZwIsn6YpYiWiBsYLSJiTsyBybVuN8=
